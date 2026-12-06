@@ -1,4 +1,4 @@
-Vehicle Counting System
+ehicle Counting System
 A Python-based vehicle counting project developed to explore programming concepts and practical problem-solving through video-based vehicle analysis.
 Overview
 The Vehicle Counting System is a Python project focused on identifying and counting vehicles from video input. It demonstrates the practical application of Python in a real-world computer vision problem.
